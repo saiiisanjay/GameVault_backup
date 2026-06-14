@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "HyperX Cloud III",
+    "category": "Headsets",
+    "price": 7999,
+    "rating": 4.8,
+    "stock": 25,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=HyperX+Cloud+III",
+    "description": "Premium gaming headset with immersive sound and comfort."
+  },
+  {
+    "id": 2,
+    "name": "Logitech G Pro X",
+    "category": "Headsets",
+    "price": 9499,
+    "rating": 4.9,
+    "stock": 18,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Logitech+G+Pro+X",
+    "description": "Professional esports gaming headset with Blue VO!CE microphone."
+  },
+  {
+    "id": 3,
+    "name": "SteelSeries Apex Pro",
+    "category": "Keyboards",
+    "price": 12999,
+    "rating": 4.8,
+    "stock": 12,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=SteelSeries+Apex+Pro",
+    "description": "Mechanical gaming keyboard with adjustable switches."
+  },
+  {
+    "id": 4,
+    "name": "Razer BlackWidow V4",
+    "category": "Keyboards",
+    "price": 11499,
+    "rating": 4.7,
+    "stock": 15,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Razer+BlackWidow+V4",
+    "description": "RGB mechanical gaming keyboard designed for performance."
+  },
+  {
+    "id": 5,
+    "name": "Razer DeathAdder V3",
+    "category": "Mice",
+    "price": 4999,
+    "rating": 4.8,
+    "stock": 30,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=DeathAdder+V3",
+    "description": "Ultra-lightweight gaming mouse with high precision sensor."
+  },
+  {
+    "id": 6,
+    "name": "Logitech G502 X",
+    "category": "Mice",
+    "price": 5999,
+    "rating": 4.9,
+    "stock": 20,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Logitech+G502+X",
+    "description": "Advanced gaming mouse with customizable controls."
+  },
+  {
+    "id": 7,
+    "name": "PS5 DualSense",
+    "category": "Controllers",
+    "price": 5499,
+    "rating": 4.9,
+    "stock": 22,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=PS5+DualSense",
+    "description": "Wireless controller with adaptive triggers and haptic feedback."
+  },
+  {
+    "id": 8,
+    "name": "Xbox Wireless Controller",
+    "category": "Controllers",
+    "price": 5299,
+    "rating": 4.8,
+    "stock": 17,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Xbox+Controller",
+    "description": "Comfortable wireless controller for Xbox and PC gaming."
+  },
+  {
+    "id": 9,
+    "name": "Secretlab Titan Evo",
+    "category": "Chairs",
+    "price": 45999,
+    "rating": 4.9,
+    "stock": 8,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Titan+Evo",
+    "description": "Premium ergonomic gaming chair with adjustable lumbar support."
+  },
+  {
+    "id": 10,
+    "name": "Corsair TC100",
+    "category": "Chairs",
+    "price": 22999,
+    "rating": 4.7,
+    "stock": 10,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Corsair+TC100",
+    "description": "Comfortable gaming chair built for long gaming sessions."
+  },
+  {
+    "id": 11,
+    "name": "ASUS ROG Swift",
+    "category": "Monitors",
+    "price": 39999,
+    "rating": 4.9,
+    "stock": 6,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=ASUS+ROG+Swift",
+    "description": "High refresh rate gaming monitor for competitive gameplay."
+  },
+  {
+    "id": 12,
+    "name": "Samsung Odyssey G5",
+    "category": "Monitors",
+    "price": 28999,
+    "rating": 4.8,
+    "stock": 9,
+    "image": "https://placehold.co/300x220/0F172A/06B6D4?text=Odyssey+G5",
+    "description": "Curved gaming monitor with stunning visuals and smooth performance."
+  }
+]
